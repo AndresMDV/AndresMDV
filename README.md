@@ -1,9 +1,9 @@
 ## 👋 Hola, soy Andrés Medina
 
-Soy **creador y cofundador de [pagina.com.co](https://pagina.com.co)** 🚀  
+Soy **creador y cofundador de [warlink.com.co](https://warlink.com.co)** 🚀  
 Esta es una aplicación web desarrollada con Django, HTMX, Alpine.js y TailwindCSS.  
 
-🌐 [Visita la aplicación aquí](https://pagina.com.co)
+🌐 [Visita la aplicación aquí](https://warlink.com.co)
 
 ---
 ### 🛠️ Tecnologías usadas:
