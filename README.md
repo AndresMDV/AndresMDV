@@ -1,16 +1,14 @@
-## Hi there 👋
+## 👋 Hola, soy Andrés Medina
 
-<!--
-**AndresMDV/AndresMDV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy **creador y cofundador de [pagina.com.co](https://pagina.com.co)** 🚀  
+Esta es una aplicación web desarrollada con Django, HTMX, Alpine.js y TailwindCSS.  
 
-Here are some ideas to get you started:
+🌐 [Visita la aplicación aquí](https://pagina.com.co)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+### 🛠️ Tecnologías usadas:
+- Django
+- HTMX
+- Alpine.js
+- TailwindCSS
+- Deploy: Atlantic.net
